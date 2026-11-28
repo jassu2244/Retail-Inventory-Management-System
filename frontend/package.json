@@ -9,18 +9,14 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@vitejs/plugin-react": "latest",
-    "axios": "latest",
-    "lucide-react": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "react-router-dom": "latest"
+    "axios": "^1.21.0",
+    "lucide-react": "^1.65.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "autoprefixer": "latest",
+    "@vitejs/plugin-react": "^6.1.2",
     "playwright": "^1.64.1",
-    "postcss": "latest",
-    "tailwindcss": "latest",
-    "vite": "latest"
+    "vite": "^8.3.5"
   }
 }
